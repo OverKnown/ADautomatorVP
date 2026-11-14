@@ -2,6 +2,11 @@ export type Language = "en" | "ru";
 export const LANGUAGE_STORAGE_KEY = "ad-automator-studio:language";
 
 const russian = {
+  New: "Новый",
+  "Save project": "Сохранить проект",
+  Block: "Блок",
+  Validate: "Проверить",
+  "Open Antimatter Dimensions": "Открыть Antimatter Dimensions",
   "Wait for condition": "Ждать условия",
   "Pause": "Пауза",
   "If — run commands": "Если — выполнить команды",

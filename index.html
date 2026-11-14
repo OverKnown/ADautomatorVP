@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
     />
-    <meta name="theme-color" content="#f7f7f5" />
+    <meta name="theme-color" content="#191a23" />
     <meta
       name="description"
       content="Visual Automator script builder for Antimatter Dimensions. Blocks, validation, and projects saved on your device."
@@ -23,9 +23,6 @@
           ><span>automator<span class="brand-light"> / studio</span></span
           ><span class="version">v0.1</span></a
         >
-        <div class="eyebrow">
-          <span data-i18n="VISUAL SCRIPT EDITOR FOR">VISUAL SCRIPT EDITOR FOR</span>
-        </div>
         <span class="game-label">ANTIMATTER DIMENSIONS</span>
       </div>
       <section
@@ -41,7 +38,7 @@
               aria-label="Project name"
               data-i18n-aria-label="Project name"
               value="First Eternity"
-            /><span class="edit-mark" aria-hidden="true">✎</span>
+            /><span class="edit-mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 4 4M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15z"/></svg></span>
           </div>
           <p class="save-state" id="save-state" role="status">
             <span data-i18n="Stored in this browser"
@@ -55,7 +52,7 @@
           aria-expanded="false"
           aria-controls="project-actions"
         >
-          <span data-i18n="Project ⌄">Project ⌄</span>
+          <span data-i18n="Project">Project</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="project-actions" id="project-actions">
           <select
@@ -67,13 +64,13 @@
             <option value="ru" lang="ru">Русский</option>
           </select>
           <button id="new-project" class="quiet">
-            <span data-i18n="＋ New">＋ New</span></button
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="New">New</span></button
           ><button id="paste-code">
-            <span data-i18n="Paste code">Paste code</span></button
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M8 5H5v16h14V5h-3M8 12h8M8 16h5"/></svg><span data-i18n="Paste code">Paste code</span></button
           ><button id="open-project">
-            <span data-i18n="Open TXT / JSON">Open TXT / JSON</span></button
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v2M3 19l3-8h16l-3 9H5a2 2 0 0 1-2-1Z"/></svg><span data-i18n="Open TXT / JSON">Open TXT / JSON</span></button
           ><button id="save-project">
-            <span data-i18n="↓ Save project">↓ Save project</span></button
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-i18n="Save project">Save project</span></button
           ><input
             type="file"
             id="file-input"
@@ -104,7 +101,7 @@
               class="mobile-only add-block"
               aria-haspopup="dialog"
             >
-              <span data-i18n="＋ Block">＋ Block</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="Block">Block</span>
             </button>
             <div class="panel-title">
               <span class="status-dot"></span>
@@ -122,7 +119,7 @@
                 aria-label="Undo"
                 data-i18n-aria-label="Undo"
               >
-                ↶</button
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 4-5 5 5 5M3 9h11a7 7 0 0 1 0 14" transform="translate(0 -2)"/></svg></button
               ><button
                 id="redo"
                 class="icon-button"
@@ -131,11 +128,11 @@
                 aria-label="Redo"
                 data-i18n-aria-label="Redo"
               >
-                ↷</button
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 4 5 5-5 5M21 9H10a7 7 0 0 0 0 14" transform="translate(0 -2)"/></svg></button
               ><span class="toolbar-separator"></span
               ><button id="examples" class="quiet">
                 <span data-i18n="Examples">Examples</span>
-                <span aria-hidden="true">⌄</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
               </button>
             </div>
           </div>
@@ -152,7 +149,7 @@
         >
           <div class="panel-toolbar">
             <span class="panel-title"
-              ><span class="code-symbol">&lt;/&gt;</span>
+              ><span class="code-symbol"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg></span>
               <span data-i18n="Automator code">Automator code</span></span
             >
           </div>
@@ -172,7 +169,7 @@
           <div class="code-actions">
             <button id="copy" class="primary">
               <span data-i18n="Copy code">Copy code</span>
-              <span aria-hidden="true">⧉</span></button
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button
             ><button
               id="download-code"
               title="Download script.txt"
@@ -180,7 +177,7 @@
               aria-label="Download script text"
               data-i18n-aria-label="Download script text"
             >
-              ↓ .txt
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> .txt
             </button>
           </div>
           <div class="validation">
@@ -188,7 +185,7 @@
               <span id="validation-status"
                 ><span data-i18n="Validation">Validation</span></span
               ><button id="check" class="quiet">
-                <span data-i18n="Validate ↻">Validate ↻</span>
+                <span data-i18n="Validate">Validate</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M20 12a8 8 0 0 0-14-5M4 12a8 8 0 0 0 14 5"/></svg>
               </button>
             </div>
             <div id="issues" aria-live="polite"></div>
@@ -207,9 +204,7 @@
           href="https://ivark.github.io/AntimatterDimensions/"
           target="_blank"
           rel="noreferrer"
-          ><span data-i18n="Open Antimatter Dimensions ↗"
-            >Open Antimatter Dimensions ↗</span
-          ></a
+          ><span data-i18n="Open Antimatter Dimensions">Open Antimatter Dimensions</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M10 3H4v17h17v-6"/></svg></a
         >
       </footer>
     </main>
@@ -217,23 +212,20 @@
     <dialog id="blocks-dialog" aria-labelledby="blocks-dialog-title">
       <div class="dialog-head">
         <h2 id="blocks-dialog-title" data-i18n="Add block">Add block</h2>
-        <button data-close aria-label="Close" data-i18n-aria-label="Close">✕</button>
+        <button data-close aria-label="Close" data-i18n-aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
       </div>
       <p data-i18n="Tap a command to append it to the script. To nest it in a condition or loop, drag the block in the editor.">Tap a command to append it to the script. To nest it in a condition or loop, drag the block in the editor.</p>
       <div id="mobile-catalog" class="mobile-catalog"></div>
     </dialog>
-    <dialog id="examples-dialog">
+    <dialog id="examples-dialog" aria-labelledby="examples-dialog-title">
       <div class="dialog-head">
         <div>
-          <span class="eyebrow"
-            ><span data-i18n="QUICK START">QUICK START</span></span
-          >
-          <h2>
+          <h2 id="examples-dialog-title">
             <span data-i18n="Start with an example">Start with an example</span>
           </h2>
         </div>
         <button data-close aria-label="Close" data-i18n-aria-label="Close">
-          ✕
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
         </button>
       </div>
       <p>
@@ -245,7 +237,7 @@
       </p>
       <div class="example-list">
         <button data-example="starter">
-          <span class="example-icon">↗</span
+          <span class="example-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M10 3H4v17h17v-6"/></svg></span
           ><span
             ><strong
               ><span data-i18n="First Eternity">First Eternity</span></strong
@@ -254,9 +246,9 @@
                 >Auto prestige → wait → Eternity</span
               ></small
             ></span
-          ><span>→</span></button
+          ><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></button
         ><button data-example="loop">
-          <span class="example-icon">↻</span
+          <span class="example-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M20 12a8 8 0 0 0-14-5M4 12a8 8 0 0 0 14 5"/></svg></span
           ><span
             ><strong
               ><span data-i18n="Eternity loop">Eternity loop</span></strong
@@ -265,9 +257,9 @@
                 >Repeat commands until the target is reached</span
               ></small
             ></span
-          ><span>→</span></button
+          ><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></button
         ><button data-example="dilation">
-          <span class="example-icon">◇</span
+          <span class="example-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9Z"/></svg></span
           ><span
             ><strong><span data-i18n="Dilation run">Dilation run</span></strong
             ><small
@@ -275,15 +267,15 @@
                 >Study preset → Dilation → reward</span
               ></small
             ></span
-          ><span>→</span>
+          ><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
         </button>
       </div>
     </dialog>
-    <dialog id="import-dialog">
+    <dialog id="import-dialog" aria-labelledby="import-dialog-title">
       <div class="dialog-head">
-        <h2><span data-i18n="Code → blocks">Code → blocks</span></h2>
+        <h2 id="import-dialog-title"><span data-i18n="Code → blocks">Code → blocks</span></h2>
         <button data-close aria-label="Close" data-i18n-aria-label="Close">
-          ✕
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
         </button>
       </div>
       <p>
@@ -299,6 +291,7 @@
       >
       <textarea
         id="import-source"
+        aria-describedby="import-error"
         rows="12"
         spellcheck="false"
         maxlength="2000000"

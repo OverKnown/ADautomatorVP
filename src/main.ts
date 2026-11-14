@@ -147,8 +147,17 @@ function update() {
     result.code.split("\n").forEach((line, i) => {
       const row = document.createElement("div");
       row.className = "code-line";
+      row.tabIndex = 0;
+      row.setAttribute("role", "button");
+      row.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          focusBlock(result.lineIds[i]);
+        }
+      });
       const number = document.createElement("span");
       number.className = "line-number";
+      number.setAttribute("aria-hidden", "true");
       number.textContent = String(i + 1);
       const content = document.createElement("code");
       content.textContent = line;
